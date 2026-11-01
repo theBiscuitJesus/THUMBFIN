@@ -1465,5 +1465,38 @@
         "default": "background-1"
       }
     ]
+  },
+  {
+    "name": "Thumb Fin shipping notice",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Shows a bar above the header, a note under Add to cart and a note in the cart between these dates (shop time zone). Dates as YYYY-MM-DD."
+      },
+      {
+        "type": "checkbox",
+        "id": "tf_ship_notice_enable",
+        "label": "Show shipping notice",
+        "default": true
+      },
+      {
+        "type": "text",
+        "id": "tf_ship_notice_start",
+        "label": "First day",
+        "default": "2026-11-01"
+      },
+      {
+        "type": "text",
+        "id": "tf_ship_notice_end",
+        "label": "Last day",
+        "default": "2026-11-17"
+      },
+      {
+        "type": "text",
+        "id": "tf_ship_notice_text",
+        "label": "Message",
+        "default": "We're away November 1–17. Orders placed now will ship on November 18."
+      }
+    ]
   }
 ]

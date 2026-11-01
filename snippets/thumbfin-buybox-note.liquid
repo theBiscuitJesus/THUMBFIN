@@ -27,6 +27,7 @@
     assign show_addon = true
   endif
 -%}
+{%- render 'thumbfin-ship-notice' -%}
 {%- if show_combo or show_addon -%}
   {{ 'thumbfin.css' | asset_url | stylesheet_tag }}
   <div class="tfr tfr-buybox-note">
