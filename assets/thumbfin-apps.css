@@ -151,3 +151,8 @@
 .jdgm-all-reviews-widget .jdgm-paginate__page { color: var(--tf-muted) !important; }
 .jdgm-review-widget .jdgm-paginate__page.jdgm-curt,
 .jdgm-all-reviews-widget .jdgm-paginate__page.jdgm-curt { color: var(--tf-neon) !important; }
+
+/* Star badges under product titles and on cards: brass to match the reviews */
+.jdgm-prev-badge .jdgm-star,
+.jdgm-preview-badge .jdgm-star { color: #cf9d3e !important; }
+.jdgm-prev-badge__text { color: #c2ab8c !important; }
