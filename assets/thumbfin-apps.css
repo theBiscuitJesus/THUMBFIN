@@ -23,3 +23,131 @@
 .jdgm-revs-tab__content .jdgm-rev__timestamp {
   color: #5a4632 !important;
 }
+
+/*
+  Judge.me review widget on product pages and the All Reviews page. It sits on the
+  site's dark brown background, but Judge.me colours its text near-black, so it was
+  hard to read. Restyle it in the site palette: cream text, brass stars, neon buttons.
+*/
+.jdgm-review-widget,
+.jdgm-all-reviews-widget {
+  --tf-cream: #f4ecdd;
+  --tf-body: #e6d8c2;
+  --tf-muted: #c2ab8c;
+  --tf-brass: #cf9d3e;
+  --tf-neon: #c3ff5c;
+  --tf-on-neon: #1a2400;
+  --tf-panel: #2f1c0e;
+  --tf-panel-2: #1a0e05;
+  --tf-line: rgba(244, 236, 221, 0.16);
+  color: var(--tf-body) !important;
+}
+.jdgm-review-widget *:not(.jdgm-star):not(.jdgm-btn):not(.jdgm-write-rev-link):not(.jdgm-submit-rev),
+.jdgm-all-reviews-widget *:not(.jdgm-star):not(.jdgm-btn):not(.jdgm-write-rev-link):not(.jdgm-submit-rev) {
+  color: inherit !important;
+  border-color: var(--tf-line) !important;
+}
+
+/* Headings, review titles and names */
+.jdgm-review-widget .jdgm-rev-widg__title,
+.jdgm-review-widget .jdgm-rev__title,
+.jdgm-review-widget .jdgm-rev__author,
+.jdgm-review-widget .jdgm-rev-widg__summary-text,
+.jdgm-all-reviews-widget .jdgm-all-reviews__header,
+.jdgm-all-reviews-widget .jdgm-rev__title,
+.jdgm-all-reviews-widget .jdgm-rev__author {
+  color: var(--tf-cream) !important;
+}
+.jdgm-review-widget .jdgm-rev__title,
+.jdgm-all-reviews-widget .jdgm-rev__title { font-weight: 600 !important; }
+
+/* Secondary lines: dates, locations, counts, sort, verified label */
+.jdgm-review-widget .jdgm-rev__timestamp,
+.jdgm-review-widget .jdgm-rev__location,
+.jdgm-review-widget .jdgm-ssr-borrowed-reviews-note,
+.jdgm-review-widget .jdgm-histogram__frequency,
+.jdgm-review-widget .jdgm-histogram__percentage,
+.jdgm-review-widget .jdgm-rev__votes,
+.jdgm-review-widget .jdgm-rev__buyer-badge,
+.jdgm-all-reviews-widget .jdgm-rev__timestamp,
+.jdgm-all-reviews-widget .jdgm-rev__buyer-badge {
+  color: var(--tf-muted) !important;
+}
+
+/* Stars in brass */
+.jdgm-review-widget .jdgm-star,
+.jdgm-all-reviews-widget .jdgm-star {
+  color: var(--tf-brass) !important;
+}
+
+/* Links in neon */
+.jdgm-review-widget a:not(.jdgm-write-rev-link):not(.jdgm-btn):not(.jdgm-rev__pic-link),
+.jdgm-all-reviews-widget a:not(.jdgm-write-rev-link):not(.jdgm-btn):not(.jdgm-rev__pic-link) {
+  color: var(--tf-neon) !important;
+}
+
+/* Reviews separated by thin lines */
+.jdgm-review-widget .jdgm-rev,
+.jdgm-all-reviews-widget .jdgm-rev {
+  border-top: 1px solid var(--tf-line) !important;
+  padding-top: 18px !important;
+}
+
+/* Initials circle */
+.jdgm-review-widget .jdgm-rev__icon,
+.jdgm-all-reviews-widget .jdgm-rev__icon {
+  background: var(--tf-panel) !important;
+  color: var(--tf-brass) !important;
+  border: 1px solid var(--tf-brass) !important;
+}
+
+/* Store replies */
+.jdgm-review-widget .jdgm-rev__reply,
+.jdgm-all-reviews-widget .jdgm-rev__reply {
+  background: var(--tf-panel) !important;
+  border-left: 3px solid var(--tf-brass) !important;
+  border-radius: 4px !important;
+}
+
+/* Rating bars */
+.jdgm-review-widget .jdgm-histogram__bar {
+  background: rgba(244, 236, 221, 0.15) !important;
+}
+.jdgm-review-widget .jdgm-histogram__bar-content {
+  background: var(--tf-brass) !important;
+}
+
+/* Buttons: Write a review, Submit, Load more */
+.jdgm-review-widget .jdgm-write-rev-link,
+.jdgm-review-widget .jdgm-btn,
+.jdgm-review-widget .jdgm-submit-rev,
+.jdgm-all-reviews-widget .jdgm-write-rev-link,
+.jdgm-all-reviews-widget .jdgm-btn {
+  background: var(--tf-neon) !important;
+  border: 1px solid var(--tf-neon) !important;
+  color: var(--tf-on-neon) !important;
+  border-radius: 3px !important;
+  font-weight: 600 !important;
+}
+.jdgm-review-widget .jdgm-write-rev-link *,
+.jdgm-review-widget .jdgm-btn * {
+  color: var(--tf-on-neon) !important;
+}
+
+/* Write-a-review form and sort menu */
+.jdgm-review-widget input,
+.jdgm-review-widget textarea,
+.jdgm-review-widget select,
+.jdgm-all-reviews-widget select {
+  background: var(--tf-panel-2) !important;
+  color: var(--tf-cream) !important;
+  border: 1px solid var(--tf-muted) !important;
+}
+.jdgm-review-widget input::placeholder,
+.jdgm-review-widget textarea::placeholder { color: var(--tf-muted) !important; }
+
+/* Pagination */
+.jdgm-review-widget .jdgm-paginate__page,
+.jdgm-all-reviews-widget .jdgm-paginate__page { color: var(--tf-muted) !important; }
+.jdgm-review-widget .jdgm-paginate__page.jdgm-curt,
+.jdgm-all-reviews-widget .jdgm-paginate__page.jdgm-curt { color: var(--tf-neon) !important; }
