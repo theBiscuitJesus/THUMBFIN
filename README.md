@@ -110,7 +110,8 @@ zip -r thumbfin-theme-redesign.zip assets blocks config layout locales sections 
 - **Pick your Thumb Fin:** each version card has a description and a "Learn more" link that follows the selected colour; the Combo and contact paper cards have "Learn more" too.
 - **Copy:** the three steps are Clean the surface / Press it on / Play, relaxed. Step 3 and the About Thumb Fin text avoid health claims ("less tendon strain", "joint health") that would need scientific substantiation.
 - **Product pages:** colour swatches linking the Original's six per-colour products (`snippets/thumbfin-sibling-swatches.liquid`, navigation only, so reviews stay per product); Add to cart always in the primary style (`snippets/buy-buttons.liquid`); Judge.me stars under the title; phone-only sticky Add to cart bar (`snippets/thumbfin-sticky-atc.liquid`).
-- **Judge.me:** `assets/thumbfin-apps.css` (loaded site-wide from `layout/theme.liquid`) forces dark text on the white review pop-ups and Reviews side tab.
+- **Judge.me:** `assets/thumbfin-apps.css` (loaded site-wide from `layout/theme.liquid`) forces dark text on the white review pop-ups and Reviews side tab. It also restyles the product-page review widget and All Reviews page for the dark theme (cream text, brass stars, neon buttons).
+- **Shipping pause notice:** `snippets/thumbfin-ship-notice.liquid` shows a bar above the header, a note under Add to cart and a note in the cart between the dates in *Theme settings → Thumb Fin shipping notice* (first used 1–17 Nov 2026), and hides itself after the last day.
 - **Settings gotcha:** Dawn's radius settings only accept even numbers. An odd value makes Shopify drop the whole `config/settings_data.json` (no colours, default fonts).
 
 ## Store changes made outside the theme (Shopify admin, via the Shopify connector)
