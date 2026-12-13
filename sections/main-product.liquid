@@ -627,6 +627,8 @@
     {
       "@context": "http://schema.org/",
       "@type": "Product",
+      {%- comment -%} Same @id as Judge.me's review markup, so Google reads one product with price, stock and star rating {%- endcomment %}
+      "@id": {{ product.url | append: '#product' | json }},
       "name": {{ product.title | json }},
       "url": {{ request.origin | append: product.url | json }},
       {% if seo_media -%}
@@ -640,7 +642,7 @@
       {%- endif %}
       "brand": {
         "@type": "Brand",
-        "name": {{ product.vendor | json }}
+        "name": {% if product.vendor == 'THUMB FIN' %}"Thumb Fin"{% else %}{{ product.vendor | json }}{% endif %}
       },
       "offers": [
         {%- for variant in product.variants -%}
@@ -659,6 +661,15 @@
               "gtin14": {{ variant.barcode }},
             {%- endif -%}
             "availability" : "http://schema.org/{% if variant.available %}InStock{% else %}OutOfStock{% endif %}",
+            "itemCondition": "https://schema.org/NewCondition",
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy",
+              "applicableCountry": "US",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+              "merchantReturnDays": 14,
+              "returnMethod": "https://schema.org/ReturnByMail",
+              "returnFees": "https://schema.org/FreeReturn"
+            },
             "price" : {{ variant.price | divided_by: 100.00 | json }},
             "priceCurrency" : {{ cart.currency.iso_code | json }},
             "url" : {{ request.origin | append: variant.url | json }}
