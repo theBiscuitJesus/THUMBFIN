@@ -160,4 +160,4 @@ All five use the category *String Instrument Accessories > Guitar Accessories > 
 
 - **Homepage:** the hero's *Search heading* ("The no-drill bass thumb rest") is the page's H1; the big headline is styled text. The homepage meta description comes from *Theme settings → Thumb Fin SEO* (overrides Online Store → Preferences).
 - **Product structured data** (`sections/main-product.liquid`): uses the same `@id` as Judge.me's review markup (`/products/<handle>#product`) so Google reads one product with offers and star rating; offers carry `itemCondition` and a 14-day free-return `MerchantReturnPolicy` (US).
-- **Store side (via the connector):** alt text on all 34 product photos; two blog articles in News, created as drafts: `add-a-bass-thumb-rest-without-drilling` and `where-to-put-a-thumb-rest-on-your-bass` (source in `content/blog/`).
+- **Store side (via the connector):** alt text on all 34 product photos; two blog articles in News, published 13 Dec 2026: `add-a-bass-thumb-rest-without-drilling` and `where-to-put-a-thumb-rest-on-your-bass` (source in `content/blog/`).
