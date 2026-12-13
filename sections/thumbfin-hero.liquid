@@ -30,10 +30,19 @@
             {%- if section.settings.badge_extra != blank %} · {{ section.settings.badge_extra | escape }}{% endif -%}
           </p>
         {%- endif -%}
-        <h1>
+        {%- comment -%} With a search heading set, it becomes the page's H1 (keyword for Google) and the big headline stays as styled text {%- endcomment -%}
+        {%- if section.settings.seo_heading != blank -%}
+          <h1 class="tfr-hero-kicker">{{ section.settings.seo_heading | escape }}</h1>
+          <p class="tfr-hero-title">
           {{- section.settings.heading | escape -}}
           {%- if section.settings.heading_line_2 != blank %} <br>{{ section.settings.heading_line_2 | escape }}{%- endif -%}
-        </h1>
+          </p>
+        {%- else -%}
+          <h1>
+          {{- section.settings.heading | escape -}}
+          {%- if section.settings.heading_line_2 != blank %} <br>{{ section.settings.heading_line_2 | escape }}{%- endif -%}
+          </h1>
+        {%- endif -%}
         {%- if section.settings.text != blank -%}
           <p class="tfr-hero-sub">{{ section.settings.text | escape }}</p>
         {%- endif -%}
@@ -69,6 +78,7 @@
     { "type": "text", "id": "rating_count", "label": "Review count", "default": "145" },
     { "type": "text", "id": "rating_suffix", "label": "Text after the count", "default": "reviews" },
     { "type": "text", "id": "badge_extra", "label": "Extra badge text", "default": "Patented design" },
+    { "type": "text", "id": "seo_heading", "label": "Search heading", "info": "Small line above the headline. It's the page's main heading for Google, so include \"bass thumb rest\".", "default": "The no-drill bass thumb rest" },
     { "type": "text", "id": "heading", "label": "Heading", "default": "Stop drilling holes" },
     { "type": "text", "id": "heading_line_2", "label": "Heading, second line", "default": "in your bass." },
     { "type": "textarea", "id": "text", "label": "Text", "default": "Thumb Fin is a suction-cup thumb rest you can place anywhere, move anytime, and remove without a trace. No screws, no adhesive, no regrets." },

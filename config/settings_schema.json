@@ -1467,6 +1467,18 @@
     ]
   },
   {
+    "name": "Thumb Fin SEO",
+    "settings": [
+      {
+        "type": "textarea",
+        "id": "tf_home_meta_description",
+        "label": "Homepage description for Google",
+        "info": "Shown under your homepage in search results. Overrides Online Store → Preferences. Aim for 150 characters or fewer.",
+        "default": "A patented suction-cup bass thumb rest. No drilling, no adhesive, and you can move it anytime. Three shapes, six colors, 4.8★ from 150+ reviews."
+      }
+    ]
+  },
+  {
     "name": "Thumb Fin shipping notice",
     "settings": [
       {
