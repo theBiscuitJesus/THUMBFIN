@@ -4,7 +4,7 @@
 
   Accepts:
   - video: {video_url} setting value; defaults to the how-to video (je4l86xumuc)
-  - poster: {image} cover image; YouTube's own thumbnail when omitted
+  - poster: {image} cover image; when omitted, assets/thumbfin-howto-cover.jpg for the how-to video, else YouTube's own thumbnail
   - heading: {string}
   - text: {string}
   - button_label: {string}
@@ -30,6 +30,9 @@
         <a class="tfr-video-facade" href="{{ watch_url }}" data-tfr-play target="_blank" rel="noopener">
           {%- if poster != blank -%}
             {{ poster | image_url: width: 1100 | image_tag: loading: 'lazy', alt: '' }}
+          {%- elsif video_id == 'je4l86xumuc' -%}
+            {%- comment -%} Cover made for the how-to video ("One thumb rest. All your basses.") {%- endcomment -%}
+            <img src="{{ 'thumbfin-howto-cover.jpg' | asset_url }}" alt="" loading="lazy" width="1280" height="720">
           {%- elsif video_type == 'youtube' -%}
             <img src="https://i.ytimg.com/vi/{{ video_id | escape }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
           {%- endif -%}
