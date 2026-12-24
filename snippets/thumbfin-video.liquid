@@ -3,7 +3,7 @@
   Vimeo until the visitor presses play (see <thumbfin-video> in assets/thumbfin.js).
 
   Accepts:
-  - video: {video_url} setting value; defaults to the existing demo (Y_QRGtpZdyI)
+  - video: {video_url} setting value; defaults to the how-to video (je4l86xumuc)
   - poster: {image} cover image; YouTube's own thumbnail when omitted
   - heading: {string}
   - text: {string}
@@ -12,7 +12,7 @@
 {%- endcomment -%}
 {%- liquid
   assign video_type = 'youtube'
-  assign video_id = 'Y_QRGtpZdyI'
+  assign video_id = 'je4l86xumuc'
   if video != blank
     assign video_type = video.type
     assign video_id = video.id

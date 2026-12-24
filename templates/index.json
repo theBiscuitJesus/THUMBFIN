@@ -253,10 +253,10 @@
     "thumbfin_video": {
       "type": "thumbfin-video",
       "settings": {
-        "video": "https://www.youtube.com/watch?v=Y_QRGtpZdyI",
+        "video": "https://www.youtube.com/watch?v=je4l86xumuc",
         "poster": "shopify://shop_images/BULLY_VIDEO.png",
         "heading": "See it mounted on a real bass",
-        "text": "Watch the two-minute demo — attaching, repositioning, and a full playing session with Thumb Fin.",
+        "text": "Watch the how-to: clean the surface, press Thumb Fin on, and play.",
         "button_label": "Watch demo"
       }
     },
@@ -534,7 +534,7 @@
         "heading": "Demo and How to use",
         "heading_size": "h1",
         "enable_video_looping": false,
-        "video_url": "https://www.youtube.com/watch?v=Y_QRGtpZdyI&t=6s",
+        "video_url": "https://www.youtube.com/watch?v=je4l86xumuc",
         "cover_image": "shopify://shop_images/BULLY_VIDEO.png",
         "description": "See how the Thumb Fin ergonomic thumb rest improves your playing technique and reduces fatigue.",
         "full_width": false,
