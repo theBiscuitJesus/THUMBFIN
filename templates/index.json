@@ -254,7 +254,6 @@
       "type": "thumbfin-video",
       "settings": {
         "video": "https://www.youtube.com/watch?v=je4l86xumuc",
-        "poster": "shopify://shop_images/BULLY_VIDEO.png",
         "heading": "See it mounted on a real bass",
         "text": "Watch the how-to: clean the surface, press Thumb Fin on, and play.",
         "button_label": "Watch demo"
