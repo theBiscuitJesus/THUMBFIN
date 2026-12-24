@@ -139,7 +139,8 @@
       ],
       "settings": {
         "video": "https://www.youtube.com/watch?v=je4l86xumuc",
-        "video_text": "Watch the how-to: clean the surface, press Thumb Fin on, and play."
+        "video_text": "Watch the how-to: clean the surface, press Thumb Fin on, and play.",
+        "video_button_label": "Watch the how-to"
       }
     },
     "thumbfin_faq": {
